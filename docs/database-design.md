@@ -1,8 +1,12 @@
 # Database Design
 
-Database: PostgreSQL
+Database: MySQL
 
 ORM: Spring Data JPA + Hibernate
+
+Database Type: Relational SQL Database
+
+## Planned Entities
 
 ## Planned Entities
 

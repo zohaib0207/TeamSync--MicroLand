@@ -10,4 +10,5 @@ Responsibilities:
 - Team matching
 - REST APIs
 
-Database: PostgreSQL
+Database: MySQL
+ORM: Spring Data JPA + Hibernate

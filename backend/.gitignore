@@ -1,0 +1,6 @@
+/target/
+.env
+.env.*
+/config/application-local.properties
+/config/application-local.yml
+/config/application-local.yaml
